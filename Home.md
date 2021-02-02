@@ -1,12 +1,18 @@
-1、时间选择的组件
-https://github.com/Bigkoo/Android-PickerView
-https://github.com/weidongjian/androidWheelView
-https://github.com/zyyoona7/WheelPicker
-https://github.com/CNCoderX/WheelView
-https://github.com/liuwan1992/CustomDatePicker
-DatePicker
+**1、时间选择的组件**
 
-2、颜色透明度百分比和十六进制
+```
+> https://github.com/Bigkoo/Android-PickerView
+> https://github.com/weidongjian/androidWheelView
+> https://github.com/zyyoona7/WheelPicker
+> https://github.com/CNCoderX/WheelView
+> https://github.com/liuwan1992/CustomDatePicker
+> DatePicker
+```
+
+
+**2、颜色透明度百分比和十六进制**
+
+```
 100% — FF
 99% — FC
 98% — FA
@@ -108,13 +114,26 @@ DatePicker
 2% — 05
 1% — 03
 0% — 00
+```
 
-3、LiveData
-https://zhuanlan.zhihu.com/p/76747541
-4、自定义圆角Span
-https://blog.csdn.net/industriously/article/details/53493392
 
-5、透明度Shape实现
+**3、LiveData**
+
+```
+> https://zhuanlan.zhihu.com/p/76747541
+```
+
+
+**4、自定义圆角Span**
+
+```
+> https://blog.csdn.net/industriously/article/details/53493392
+```
+
+
+**5、透明度Shape实现**
+
+```
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item>
         <shape android:shape="rectangle">
@@ -165,30 +184,63 @@ https://blog.csdn.net/industriously/article/details/53493392
         </shape>
     </item>
 </layer-list>
-6、RN环境配置
-https://www.jianshu.com/p/e17623a3b6a6
+```
 
-7、音频录制
+**6、RN环境配置**
+
+```
+https://www.jianshu.com/p/e17623a3b6a6
+```
+
+
+**7、音频录制**
+
+```
 https://github.com/AFinalStone/AudioRecord
 https://github.com/Dimowner/AudioRecorder
 https://github.com/Tougee/AudioRecorderView
 https://github.com/dreamfish797/AudioRecorder
 https://github.com/Piasy/RxAndroidAudio
 https://github.com/adrielcafe/AndroidAudioConverter
+```
 
-8、视频录制
+
+**8、视频录制**
+
+```
 https://github.com/aserbao/AndroidCamera
-9、Spannable
+```
+
+**9、Spannable**
+
+```
 https://zhuanlan.zhihu.com/p/260797834
+```
 
-10、SVGA
+
+**10、SVGA**
+
+```
 https://github.com/svga/SVGAPlayer-Android
+```
 
-11、Boto3安装
+
+**11、Boto3安装**
+
+```
 sudo pip install boto3
 
-12、ProgressBar
-https://www.jianshu.com/p/c52ceee36f70
+```
 
-13、Kotlin协程
+**12、ProgressBar**
+
+```
+https://www.jianshu.com/p/c52ceee36f70
+```
+
+
+**13、Kotlin协程**
+
+```
 https://mp.weixin.qq.com/s?__biz=MzAwODY4OTk2Mg==&mid=2652052998&idx=2&sn=18715a7e33b7f7a5878bd301e9f8f935&scene=21#wechat_redirect
+```
