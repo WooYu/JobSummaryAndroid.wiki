@@ -249,17 +249,32 @@ https://mp.weixin.qq.com/s?__biz=MzAwODY4OTk2Mg==&mid=2652052998&idx=2&sn=18715a
 ```
 [Kotlin跳出循环](https://blog.csdn.net/crazy1235/article/details/85706316)
 
-14、安卓中事件分发总结
+**14、安卓中事件分发总结**
+
+```
 https://blog.csdn.net/qq_36391075/article/details/81878672
+```
 
-15、FileProvider
+
+**15、FileProvider**
+
+```
 https://www.jianshu.com/p/47fcd7873f39
+```
 
-16、适配
+
+**16、适配**
+
+```
 7.0
 https://blog.csdn.net/yang1349day/article/details/81476580
 11
 https://blog.csdn.net/yechaoa/article/details/113343062?utm_source=app&app_version=4.5.2
+```
 
-17、Android中目录
+
+**17、Android中目录**
+
+```
 https://blog.csdn.net/wzhworld/article/details/83718336
+```
