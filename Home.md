@@ -288,3 +288,6 @@ https://blog.csdn.net/weixin_36709064/article/details/82919785
 
 19、通知栏
 https://www.jianshu.com/p/c15e90ca2abf
+
+20、Kotlin中单例
+https://www.jianshu.com/p/9bd45b2af9f4
