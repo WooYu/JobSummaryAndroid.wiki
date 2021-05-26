@@ -1,18 +1,17 @@
- # **1、时间选择的组件**
-
-> ```
-> > https://github.com/Bigkoo/Android-PickerView
-> > https://github.com/weidongjian/androidWheelView
-> > https://github.com/zyyoona7/WheelPicker
-> > https://github.com/CNCoderX/WheelView
-> > https://github.com/liuwan1992/CustomDatePicker
-> > DatePicker
-> ```
-***
 
 
+# **1、时间选择的组件**
 
-**2、颜色透明度百分比和十六进制**
+```
+> https://github.com/Bigkoo/Android-PickerView
+> https://github.com/weidongjian/androidWheelView
+> https://github.com/zyyoona7/WheelPicker
+> https://github.com/CNCoderX/WheelView
+> https://github.com/liuwan1992/CustomDatePicker
+> DatePicker
+```
+
+# **2、颜色透明度百分比和十六进制**
 
 ```
 100% — FF
@@ -119,43 +118,21 @@
 ```
 
 
-**3、LiveData**
+# **3、LiveData**
 
 ```
 > https://zhuanlan.zhihu.com/p/76747541
 ```
-## Getting Started
- 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
- 
-## Migration Guide
- 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
- 
-## Communication
- 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
- 
-## Information
- 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
-复制代码
 
-**4、自定义圆角Span**
+
+# **4、自定义圆角Span**
 
 ```
 > https://blog.csdn.net/industriously/article/details/53493392
 ```
 
 
-**5、透明度Shape实现**
+# **5、透明度Shape实现**
 
 ```
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
@@ -210,7 +187,7 @@
 </layer-list>
 ```
 
-**6、RN环境配置**
+# **6、RN环境配置**
 
 ```
 https://www.jianshu.com/p/e17623a3b6a6
@@ -229,41 +206,41 @@ https://github.com/adrielcafe/AndroidAudioConverter
 ```
 
 
-## **8、视频录制**
+# **8、视频录制**
 
 ```
 https://github.com/aserbao/AndroidCamera
 ```
 
-**9、Spannable**
+# **9、Spannable**
 
 ```
 https://zhuanlan.zhihu.com/p/260797834
 ```
 
 
-**10、SVGA**
+# **10、SVGA**
 
 ```
 https://github.com/svga/SVGAPlayer-Android
 ```
 
 
-**11、Boto3安装**
+# **11、Boto3安装**
 
 ```
 sudo pip install boto3
 
 ```
 
-**12、ProgressBar**
+# **12、ProgressBar**
 
 ```
 https://www.jianshu.com/p/c52ceee36f70
 ```
 
 
-**13、Kotlin**
+# **13、Kotlin**
 
 [Kotlin中文官方网站](https://www.kotlincn.net/docs/reference/android-overview.html)
 
@@ -273,21 +250,21 @@ https://mp.weixin.qq.com/s?__biz=MzAwODY4OTk2Mg==&mid=2652052998&idx=2&sn=18715a
 ```
 [Kotlin跳出循环](https://blog.csdn.net/crazy1235/article/details/85706316)
 
-**14、安卓中事件分发总结**
+# **14、安卓中事件分发总结**
 
 ```
 https://blog.csdn.net/qq_36391075/article/details/81878672
 ```
 
 
-**15、FileProvider**
+# **15、FileProvider**
 
 ```
 https://www.jianshu.com/p/47fcd7873f39
 ```
 
 
-**16、适配**
+# **16、适配**
 
 ```
 7.0
@@ -297,29 +274,52 @@ https://blog.csdn.net/yechaoa/article/details/113343062?utm_source=app&app_versi
 ```
 
 
-**17、Android中目录**
+# **17、Android中目录**
 
 ```
 https://blog.csdn.net/wzhworld/article/details/83718336
 ```
 
-**18、Rxjava**
+# **18、Rxjava**
 
 ```
 操作符
 https://blog.csdn.net/weixin_36709064/article/details/82919785
 ```
 
-19、通知栏
+# **19、通知栏**
+```
 https://www.jianshu.com/p/c15e90ca2abf
+```
 
-20、Kotlin中单例
+# **20、Kotlin中单例**
+```
 https://www.jianshu.com/p/9bd45b2af9f4
+```
 
-21、点击非Edittext区域隐藏键盘
+# **21、点击非Edittext区域隐藏键盘**
+```
 https://blog.csdn.net/mad1989/article/details/25069821
 在activity中处理
-***
+```
 
-***
-> > 1. 1. 
+# **22、Retrofit使用**
+```
+https://blog.csdn.net/guohaosir/article/details/78942485
+https://www.jianshu.com/p/4268e434150a
+```
+
+# **23、CoordinatorLayout**
+```
+https://www.jianshu.com/p/b987fad8fcb4
+```
+
+# **24、RecyclerView平滑滚动**
+```
+https://blog.csdn.net/qq_20613731/article/details/112854243
+```
+
+# **22、EditText**
+```
+价格的处理：https://blog.csdn.net/sziitjin/article/details/108377863
+```
